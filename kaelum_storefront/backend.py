@@ -245,11 +245,11 @@ class KaelumStorefrontBackend(StorefrontBackend):
                 "or down. KAE is not an investment, earns no return and is not worth "
                 "holding or buying in bulk for gain; never suggest otherwise. Customers "
                 "buy KAE at full price; the saving is the merchant's discount on goods "
-                "when they spend KAE. Every merchant gives at least 6% and many give "
-                "more: always quote the product's own discount_pct from its attributes, "
+                "when they spend KAE. A merchant that offers a KAE discount gives at least "
+                "6%, and each merchant chooses who gets it: always quote the product's own discount_pct from its attributes, "
                 "never the 6% minimum, and never promise a bigger discount or a code "
-                "that is not in the product data. A 4.5% platform fee is added at "
-                "checkout. The shopper always confirms payment themselves on kaelum.app."
+                "that is not in the product data. A 1% platform fee is added at "
+                "checkout when a discount is given, and none otherwise. The shopper always confirms payment themselves on kaelum.app."
             )
         }
 
